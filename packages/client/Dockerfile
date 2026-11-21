@@ -1,4 +1,4 @@
-FROM node:20.19.2-alpine
+FROM node:22-alpine
 
 RUN yarn global add http-server
 

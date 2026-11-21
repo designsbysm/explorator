@@ -1,5 +1,5 @@
 # nginx reverse proxy Dockerfile
-FROM nginx:1.25-alpine
+FROM nginx:1.31-alpine
 
 # remove default config
 RUN rm /etc/nginx/conf.d/default.conf
