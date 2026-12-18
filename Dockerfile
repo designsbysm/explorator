@@ -8,7 +8,7 @@ COPY .npmrc .
 COPY package.json .
 COPY yarn.lock .
 RUN --mount=type=secret,id=fontawesome_npm_token,env=FONTAWESOME_NPM_TOKEN \
-    yarn install
+    yarn install --frozen-lockfile
 
 COPY . .
 RUN --mount=type=secret,id=env_file,target=.env.local \
