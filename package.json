@@ -1,6 +1,6 @@
 {
 	"dependencies": {
-		"@awesome.me/kit-0975137751": "^1.0.16",
+		"@awesome.me/kit-7a84cf3882": "^1.0.6",
 		"@fortawesome/fontawesome-svg-core": "^7.3.1",
 		"@fortawesome/react-fontawesome": "^3.5.0",
 		"@t3-oss/env-nextjs": "^0.13.11",
@@ -19,7 +19,7 @@
 		"tailwindcss": "4.3.5",
 		"typescript": "^7.1.2"
 	},
-	"license": "MIT",
+	"license": "SEE LICENSE IN LICENSE",
 	"name": "@designsbysm/explorator",
 	"private": false,
 	"scripts": {

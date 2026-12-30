@@ -7,10 +7,10 @@
   resolved "https://registry.yarnpkg.com/@alloc/quick-lru/-/quick-lru-5.3.0.tgz#9073d52ad3cebbedd0d8c9f3e65aa5527fabd1e0"
   integrity sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==
 
-"@awesome.me/kit-0975137751@^1.0.16":
-  version "1.0.16"
-  resolved "https://npm.fontawesome.com/@awesome.me/kit-0975137751/-/kit-0975137751-1.0.16.tgz#8da58458f5112eddfa206a4011969ff656f5b5ee"
-  integrity sha512-1DnL5IA7rKqlOtkp1WFLz42CRiH7Kq/GmIsbJaldHTf4lz+NM39cwQrf1hVYh6f85JULpNmCu3SJ8cIqeHvlQQ==
+"@awesome.me/kit-7a84cf3882@^1.0.6":
+  version "1.0.6"
+  resolved "https://npm.fontawesome.com/@awesome.me/kit-7a84cf3882/-/kit-7a84cf3882-1.0.6.tgz#b76769ca2870dc56085011a55a68b1bd4154069e"
+  integrity sha512-+yPSRMmJAQMttVUt8elzLoxykBzXMUvhRB4nTd/bwroIT1A7E6DOjtGFWYkoo2O5G93K5nWqTUdDKeKO75SnRw==
   dependencies:
     "@fortawesome/fontawesome-common-types" "^7.3.1"
 
