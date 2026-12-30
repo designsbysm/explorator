@@ -10,7 +10,7 @@
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.11",
+		"@biomejs/biome": "^2.6.12",
 		"@designsbysm/shared-config": "^1.0.1",
 		"@tailwindcss/turbopack": "4.3.5",
 		"@types/node": "^26.6.12",
@@ -21,6 +21,7 @@
 	},
 	"license": "SEE LICENSE IN LICENSE",
 	"name": "@designsbysm/explorator",
+	"packageManager": "yarn@6.0.0-rc.25",
 	"private": false,
 	"scripts": {
 		"build": "next build",
